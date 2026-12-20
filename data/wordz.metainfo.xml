@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Wordz</name>
+  <summary>Look up highlighted words in any app, offline</summary>
+  <description>
+    <p>
+      Wordz is a small dictionary popup for Linux desktops. Highlight or
+      double-click a word in a document viewer, press a shortcut, and read its
+      definition without leaving the page.
+    </p>
+    <p>
+      Definitions come from two offline sources: WordNet for short, modern
+      senses and GCIDE (Webster's 1913) for extra detail. The popup also lets
+      you search or correct the word directly, and suggests close matches when
+      a word is not found.
+    </p>
+    <p>
+      Wordz is designed for GNOME on Wayland, where global hotkeys work
+      through a normal desktop shortcut, but also runs on X11 and other
+      GTK-based desktops.
+    </p>
+  </description>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <provides>
+    <binary>wordz</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>Dictionary</category>
+    <category>Education</category>
+  </categories>
+  <keywords>
+    <keyword>dictionary</keyword>
+    <keyword>define</keyword>
+    <keyword>definition</keyword>
+    <keyword>lookup</keyword>
+    <keyword>word</keyword>
+    <keyword>offline</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/Lusan-senu/wordz/main/docs/screenshot.png</image>
+      <caption>Looking up a word with Wordz</caption>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/Lusan-senu/wordz</url>
+  <url type="bugtracker">https://github.com/Lusan-senu/wordz/issues</url>
+  <developer id="@DEVELOPER_ID@">
+    <name>Wordz contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-20">
+      <description>
+        <p>First release: offline popup lookup, search field, spelling suggestions and GNOME shortcut installer.</p>
+      </description>
+    </release>
+  </releases>
+</component>

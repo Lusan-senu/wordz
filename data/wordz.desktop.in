@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Wordz
+GenericName=Dictionary
+Comment=Look up highlighted words offline (GCIDE + WordNet)
+Exec=@EXEC@
+Icon=@APP_ID@
+Terminal=false
+Categories=Utility;TextTools;Dictionary;
+Keywords=dictionary;define;definition;lookup;word;thesaurus;offline;english;
+StartupNotify=true
